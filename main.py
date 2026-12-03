@@ -21,9 +21,9 @@ from telegram.ext import (
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = os.environ["BOT_TOKEN"]
+BOT_TOKEN = os.environ["BOT_TOKEN"].strip()
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
-PUBLIC_URL = os.environ["PUBLIC_URL"].rstrip("/")
+PUBLIC_URL = os.environ["PUBLIC_URL"].strip().rstrip("/")
 WEBHOOK_SECRET = os.environ["WEBHOOK_SECRET"]
 MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
