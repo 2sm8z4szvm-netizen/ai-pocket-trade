@@ -25,7 +25,7 @@ BOT_TOKEN = os.environ["BOT_TOKEN"].strip()
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 PUBLIC_URL = os.environ["PUBLIC_URL"].strip().rstrip("/")
 WEBHOOK_SECRET = os.environ["WEBHOOK_SECRET"]
-MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
